@@ -2,21 +2,31 @@
 
 # Simple Map
 
-A WoW Forever addon that lets you move the map frame anywhere, uncovers the hidden zones and unexplored areas of the world map, and makes the full-screen map scalable and movable. The full-screen map no longer blacks out the game, so the world stays in view around it.
+Move, scale and fully reveal the world map, without the black screen.
+
+- **Move** the map anywhere
+- **Uncover** hidden zones and unexplored areas
+- **Scale** the full-screen map
+
+## Why use it
+
+- **The world stays in view.** The full-screen map no longer blacks out the game, and you can click through to it.
+- **The whole map.** Unexplored areas show in full, with names on hover. Your exploration progress stays as it is.
+- **Nothing to set up.** A lightweight alternative to Leatrix Maps and Mapster.
 
 ## Features
 
-- Move the map frame anywhere: drag the title bar of the Map & Quest Log or the full-screen map. Each keeps its own place.
-- Uncover hidden zones: every zone shows in full, including the areas you have not explored yet, and hovering any area shows its name. Your exploration progress stays as it is.
-- Scale the full-screen map: drag its bottom-right corner to make it bigger or smaller. Zooming in and out keeps working at any size.
-- See the game world around the full-screen map instead of a black screen, and click through to it.
-- Nothing to set up.
+- Drag the title bar of the Map & Quest Log or the full-screen map. Each keeps its own place
+- Drag the full-screen map's bottom-right corner to make it bigger or smaller
+- Zooming keeps working at any size
 
-## Usage
+## Quick start
 
-1. Open the map with M.
-2. Drag its title bar to move it.
-3. On the full-screen map, drag the bottom-right corner to scale it.
-4. Scroll over the map to zoom in on any area.
+1. Open the map with M
+2. Drag its title bar to move it
+3. On the full-screen map, drag the bottom-right corner to scale it
+4. Scroll over the map to zoom in on any area
 
-Type /sm reset to put the map back in its usual place and size.
+## Commands
+
+`/sm reset` puts the map back in its usual place and size
