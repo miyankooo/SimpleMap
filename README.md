@@ -4,15 +4,15 @@
 
 Move, scale and fully reveal the world map, without the black screen.
 
-- **Move** the map anywhere
-- **Uncover** hidden zones and unexplored areas
-- **Scale** the full-screen map
+- Move the map anywhere
+- Uncover hidden zones and unexplored areas
+- Scale the full-screen map
 
 ## Why use it
 
-- **The world stays in view.** The full-screen map no longer blacks out the game, and you can click through to it.
-- **The whole map.** Unexplored areas show in full, with names on hover. Your exploration progress stays as it is.
-- **Nothing to set up.** A lightweight alternative to Leatrix Maps and Mapster.
+- The world stays in view. The full-screen map no longer blacks out the game, and you can click through to it.
+- The whole map. Unexplored areas show in full, with names on hover. Your exploration progress stays as it is.
+- Nothing to set up. A lightweight alternative to Leatrix Maps and Mapster.
 
 ## Features
 
